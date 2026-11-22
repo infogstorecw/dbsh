@@ -17,4 +17,14 @@
     "cardListJson": "cardlist1.json",
     "hairetuDataJson": "hairetudata1.json"
   }
+  ,
+  "1.13.2": {
+    "noDest": "0",
+    "noDestMsg": "配列表配信までお待ちください",
+    "compMsg": "",
+    "cardRev": "2",
+    "hairetuRev": "2",
+    "cardListJson": "cardlist1.json",
+    "hairetuDataJson": "hairetudata1.json"
+  }
 }
