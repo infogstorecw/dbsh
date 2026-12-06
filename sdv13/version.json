@@ -12,19 +12,18 @@
     "noDest": "0",
     "noDestMsg": "配列表配信までお待ちください",
     "compMsg": "",
-    "cardRev": "1",
-    "hairetuRev": "1",
-    "cardListJson": "cardlist1.json",
-    "hairetuDataJson": "hairetudata1.json"
-  }
-  ,
+    "cardRev": "4",
+    "hairetuRev": "4",
+    "cardListJson": "cardlist3.json",
+    "hairetuDataJson": "hairetudata3.json"
+  },
   "1.13.2": {
     "noDest": "0",
     "noDestMsg": "配列表配信までお待ちください",
     "compMsg": "",
-    "cardRev": "2",
-    "hairetuRev": "3",
-    "cardListJson": "cardlist1.json",
-    "hairetuDataJson": "hairetudata2.json"
+    "cardRev": "4",
+    "hairetuRev": "4",
+    "cardListJson": "cardlist3.json",
+    "hairetuDataJson": "hairetudata3.json"
   }
 }
