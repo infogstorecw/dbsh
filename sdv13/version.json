@@ -13,17 +13,17 @@
     "noDestMsg": "配列表配信までお待ちください",
     "compMsg": "",
     "cardRev": "4",
-    "hairetuRev": "4",
+    "hairetuRev": "5",
     "cardListJson": "cardlist3.json",
-    "hairetuDataJson": "hairetudata3.json"
+    "hairetuDataJson": "hairetudata4.json"
   },
   "1.13.2": {
     "noDest": "0",
     "noDestMsg": "配列表配信までお待ちください",
     "compMsg": "",
     "cardRev": "4",
-    "hairetuRev": "4",
+    "hairetuRev": "5",
     "cardListJson": "cardlist3.json",
-    "hairetuDataJson": "hairetudata3.json"
+    "hairetuDataJson": "hairetudata4.json"
   }
 }
